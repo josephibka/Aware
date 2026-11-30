@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.DS_Store
+.venv-ml/
+/data/browsesafe-plus-plus/
+/models/
+
+# User-reviewed scan evidence can contain private page text.
+/fixtures/aware-candidate-collected.jsonl
